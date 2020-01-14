@@ -1,8 +1,8 @@
 ## Функции
 
-Изменение приоритетов выбора управляющего устройства.
+Инициализация библиотеки.
 
-[Precedency(Precedency.l = #Profile0)](https://github.com/GreenBytes95/MoK/wiki/Precedency)
+[Init()](https://github.com/GreenBytes95/MoK/wiki/Init())
 
 Получение информации о подключении устройства.
 
