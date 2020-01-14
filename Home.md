@@ -2,16 +2,28 @@
 
 Инициализация библиотеки.
 
-[Init()](https://github.com/GreenBytes95/MoK/wiki/Init())
+[Init()](https://github.com/GreenBytes95/USB/wiki/Init())
 
-Получение информации о подключении устройства.
+Поиск устройства.
 
-[Device(cDevice.l = #DeviceHID)](https://github.com/GreenBytes95/MoK/wiki/Device)
+[Device(Key.l, PID.u = #PID, VID.u = #VID, TX.l = #TX, RX.l = #RX)](https://github.com/GreenBytes95/USB/wiki/Device())
 
-Эмуляция Клавиатуры с использованием управляющего устройства.
+Закрытие устройства.
 
-[Keyboard(cKey.l = #VK_SPACE, delay.l = 32, Method.l = #Click, Type.l = #PROFILE)](https://github.com/GreenBytes95/MoK/wiki/Keyboard)
+[Close(*USB.USB)](https://github.com/GreenBytes95/USB/wiki/Close())
 
-Эмуляция Мыши с использованием управляющего устройства.
+Ожидание и чтение пакета с устройства.
 
-[Mouse(cKey.l = #Left, delay.l = 32, Method.l = #Click, Type.l = #PROFILE)](https://github.com/GreenBytes95/MoK/wiki/Mouse)
+[ReadD(*USB.USB)](https://github.com/GreenBytes95/USB/wiki/ReadD())
+
+Запись пакета в устройство.
+
+[WriteD(*USB.USB)](https://github.com/GreenBytes95/USB/wiki/WriteD())
+
+Запись и чтение пакета с устройства.
+
+[WriteRead(*USB.USB)](https://github.com/GreenBytes95/USB/wiki/WriteRead())
+
+Чтение ключа с устройства.
+
+[GetKey(*USB.USB)](https://github.com/GreenBytes95/USB/wiki/GetKey())
